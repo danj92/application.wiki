@@ -5,6 +5,7 @@
 * :orange_book: [[Work rules]] 
 * :gear: [[Project setup]] 
 * :hammer: [[Editors configuration]] 
+* :electric_plug: [[Plugins configuration]]
 
 ### Integrations
 * :bar_chart: [[SEO Compendium]] 

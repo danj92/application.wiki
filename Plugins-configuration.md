@@ -13,7 +13,7 @@
     "no-missing-end-of-source-newline": true,
     "color-hex-case": "lower",
     "string-quotes": "single",
-    "declaration-colon-space-after": "always",
+    "declaration-colon-space-after": "always-single-line",
     "declaration-colon-space-before": "never",
     "declaration-empty-line-before": "never",
     "declaration-block-semicolon-newline-after": "always",

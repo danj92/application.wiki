@@ -1,7 +1,7 @@
 ## Stylelint
-install plugins
+* install plugins
 ``` npm install stylelint -D ```
-Create a rule file for writing styles `.stylelintrc`
+* Create a rule file for writing styles `.stylelintrc`
 
 ```
 {
@@ -24,7 +24,7 @@ Create a rule file for writing styles `.stylelintrc`
   }
 }
 ```
-Add scripts to `package.json`
+* Add scripts to `package.json`
 
 ```
   "scripts": {
@@ -33,7 +33,7 @@ Add scripts to `package.json`
    ...
   }
 ```
- Run lint
+*  Run lint
 ```
  npm run lint
 ```

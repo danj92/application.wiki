@@ -37,6 +37,22 @@ Add scripts to `package.json`
 ```
  npm run lint
 ```
+## json-server
+```
+npm install json-server -D
+```
+Create `db.json`
+```
+{
+  "people": [
+    {
+      "id": 0,
+      "name": "Jon"
+      "avatar": "http://"
+    }
+  ]
+}
+```
 
 ## Faker
 Create fake data

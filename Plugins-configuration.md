@@ -24,7 +24,7 @@ Create a rule file for writing styles `.stylelintrc`
   }
 }
 ```
-* Add scripts to `package.json`
+Add scripts to `package.json`
 
 ```
   "scripts": {
@@ -33,13 +33,13 @@ Create a rule file for writing styles `.stylelintrc`
    ...
   }
 ```
-*  Run lint
+ Run lint
 ```
  npm run lint
 ```
 
 ## faker
-Create fake data:
+Create fake data
 ```
 npm install faker -D
 ```

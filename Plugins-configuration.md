@@ -53,6 +53,11 @@ Create `db.json`
   ]
 }
 ```
+
+Run server with data (`db.json`)
+```
+json-server db.json
+```
 Type s + enter at any time to create a snapshot of the database
 
 ## Faker

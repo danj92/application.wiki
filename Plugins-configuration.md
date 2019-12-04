@@ -1,7 +1,7 @@
 ## Stylelint
-* Install plugins
+Install plugins  
 ``` npm install stylelint -D ```
-* Create a rule file for writing styles `.stylelintrc`
+Create a rule file for writing styles `.stylelintrc`
 
 ```
 {

@@ -37,3 +37,29 @@
 ```
  npm run lint
 ```
+
+## faker
+Create fake data:
+```
+npm install faker -D
+```
+Create `generate.js`
+```
+module.exports = function() {
+  const faker = require('faker');
+  const data = {
+    people: Array.from({ length: 4 }, (_, n) => {
+      return {
+        id: n,
+        name: faker.name.findName(),
+        avatar: faker.internet.avatar(),
+      };
+    }),
+  };
+  return JSON.parse(JSON.stringify(data));
+};
+```
+Run server with fake data
+```
+json-server generate.js
+```

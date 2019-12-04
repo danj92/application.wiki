@@ -53,6 +53,7 @@ Create `db.json`
   ]
 }
 ```
+Type s + enter at any time to create a snapshot of the database
 
 ## Faker
 Create fake data

@@ -38,7 +38,7 @@ Add scripts to `package.json`
  npm run lint
 ```
 
-## faker
+## Faker
 Create fake data
 ```
 npm install faker -D

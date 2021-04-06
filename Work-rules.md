@@ -1,5 +1,5 @@
 ## Commit naming
-`[type APP-ID] description` e.g. `[fix APP-73] fixed mising errors in FormErrorsComponent`
+`[type APP-ID] description`
 
 When working on a subbug or other sub task the commit name should include both the parent task id and sub task id like depicted below:
 
